@@ -31,3 +31,29 @@ In de main ben ik eerst begonnen met een header. Dit heb ik gedaan omdat ik dit 
                 <h1>Team IOS</h1>
            </article>  
 ```
+![Schermafbeelding 2024-01-14 om 9 58 09 PM](https://github.com/latoyaln/the-startup-responsive-interactieve-website/assets/76912011/66611104-8f30-45e1-98a0-900e990e9e6e)
+
+Na de header ben ik begonnen met wat tekst over het team.
+Ik heb ervoor gekozen om te werken met IOS emojis als foto voor personen. Dit omdat ik aan de slag ben gegaan met de IOS teams pagina.
+
+```
+    <section class="team-section">
+            <article class="team-member">
+                <div class="image-container">
+                    <img src="assets/images/memoji/person1.webp" alt="Person 1">
+                </div>
+                <p>firstName lastName</p>
+                <p>role</p>
+            </article>
+            <article class="team-member">
+                <div class="image-container">
+                    <img src="assets/images/memoji/person2.webp" alt="Person 2">
+                </div>
+                <p>firstName lastName</p>
+                <p>role</p>
+            </article>
+         </section>
+```
+![Schermafbeelding 2024-01-14 om 10 00 46 PM](https://github.com/latoyaln/the-startup-responsive-interactieve-website/assets/76912011/55b2be89-b727-47bb-b434-6a0f543ab918)
+
+
