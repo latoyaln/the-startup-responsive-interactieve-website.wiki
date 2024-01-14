@@ -19,7 +19,7 @@ Het concept moet waardevol zijn voor sollicitanten en moet hun over de streep tr
 Wat Triple verwacht in het concept:
 
 - Een pagina van minimaal 1 van de Development teams (Web, SmartTV, ReactNaPve, Android, iOS, .NET en NodeJS)
-- Ontworpen in de Triple huissPjl
+- Ontworpen in de Triple huisstijl
 - Cultuur van Triple komt erin terug
 - Overtuiging hebben om sollicitanten over de streep te kunnen trekken
 
@@ -30,4 +30,5 @@ De oplevering bestaat uit verschillende onderdelen, zowel een oplevering van het
 De eindpresentatie staat gepland op donderdag 25 januari om 14:00 bij Triple op kantoor in Alkmaar.
 
 De oplevering van het eindproduct zien wij graag woensdag 24 januari eind van de dag via de mail, op deze wijze kan er donderdagochtend gekeken worden naar de broncode en kan er eventuele feedback voorbereid worden.
+
 
