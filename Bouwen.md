@@ -69,6 +69,9 @@ document.addEventListener('DOMContentLoaded', function () {
 });
 ```
 
+![Schermafbeelding 2024-01-14 om 10 05 06 PM](https://github.com/latoyaln/the-startup-responsive-interactieve-website/assets/76912011/df1f2028-5f85-4b73-873d-1815b68d3cc2)
+
+
 ### Main
 
 In de main ben ik eerst begonnen met een header. Dit heb ik gedaan omdat ik dit terug zie op veel van de Triple pagina's.
