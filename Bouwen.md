@@ -74,7 +74,7 @@ document.addEventListener('DOMContentLoaded', function () {
 
 ### Main
 
-In de main ben ik eerst begonnen met een header. Dit heb ik gedaan omdat ik dit terug zie op veel van de Triple pagina's.
+In de main ben ik eerst begonnen met een hero. Dit heb ik gedaan omdat ik dit terug zie op veel van de Triple pagina's.
 
 ```
          <img src="assets/images/header.jpeg" alt="triple gaming">
@@ -85,7 +85,7 @@ In de main ben ik eerst begonnen met een header. Dit heb ik gedaan omdat ik dit 
 ```
 ![Schermafbeelding 2024-01-14 om 9 58 09 PM](https://github.com/latoyaln/the-startup-responsive-interactieve-website/assets/76912011/66611104-8f30-45e1-98a0-900e990e9e6e)
 
-Na de header ben ik begonnen met wat tekst over het team.
+Na de hero ben ik begonnen met wat tekst over het team.
 Ik heb ervoor gekozen om te werken met IOS emojis als foto voor personen. Dit omdat ik aan de slag ben gegaan met de IOS teams pagina.
 
 ```
