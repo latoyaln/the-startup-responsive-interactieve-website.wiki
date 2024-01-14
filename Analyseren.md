@@ -31,5 +31,3 @@ De eindpresentatie staat gepland op donderdag 25 januari om 14:00 bij Triple op 
 
 De oplevering van het eindproduct zien wij graag woensdag 24 januari eind van de dag via de mail, op deze wijze kan er donderdagochtend gekeken worden naar de broncode en kan er eventuele feedback voorbereid worden.
 
-De volledige Debriefing is te lezen via onderstaande link:
-
