@@ -1,0 +1,6 @@
+Op 17 Januari heb ik een stand up gedaan samen met mijn team genoten van Triple en docent Koop. Zo werd besproken wat iedereen gedaan heeft, waar iedereen mee vast liep en waar je verder mee gaat.
+
+Ik begon met het luisteren naar wat Tom heeft gedaan. Hij vertelde dat hij een mobile versie heeft gemaakt en dat dit goed verliep. Het enige waar hij tegen aan liep is het feit dat een van zijn fonts niet inladen. Hij gaat verder aan zijn github wiki bijvullen en de issues die hij bij de code/design review heeft gekregen gaat hij oplossen. Hij is momenteel goed op weg en is bezig met relevante dingen die aansluiten op het les stof. Koop gaf aan dat hij nu moet gaan werken aan de issue.
+
+
+Ik heb aan Koop verteld dat ik eerst ben gaan werken aan mijn mobile versie en dat het mij al goed is gelukt een interactie te maken. Ik vertelde dat ik gister vast liep met een gedeelte van mijn navigatie maar dat dit ondertussen is gelukt. Ik loop verder nergens mee vast en ik ben verder gegaan aan de issue die ik heb gekregen. Inmiddels is het mij gelukt om deze op te lossen. Ik ga nu verder aan het werken van de laptop versie. Koop gaf aan dat het al goed is waar ik mee bezig ben.
