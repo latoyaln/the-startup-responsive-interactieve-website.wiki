@@ -4,13 +4,13 @@
 Openen van het hamburger menu
 
 ### Scenario
-Je bent een sollicitant die bij de teams pagina van Triple terecht is gekomen op je telefoon. Je wilt graag navigeren naar Job openings. 
+Je bent een sollicitant die bij de teams pagina van Triple terecht is gekomen op je telefoon. Je wilt nu graag terug navigeren naar Job openings. 
 
 ### Taak
 Navigeren via browser
 
 ### Scenario
-Je bent een sollicitant die bij de teams pagina van Triple terecht is gekomen op je telefoon, je bedenkt je dat je dit toch liever op je laptop bekijkt. Kijk of het navigeren via mobiel net zo gemakkelijk gaat als via de laptop.
+Je bent een sollicitant die bij de teams pagina van Triple terecht is gekomen op je telefoon, je bedenkt je dat je dit toch liever op je laptop bekijkt. Bekijk of navigeren via mobiel net zo gemakkelijk gaat als via de laptop.
 
 
 ## Test met gebruiker
