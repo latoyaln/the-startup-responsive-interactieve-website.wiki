@@ -17,3 +17,9 @@ Je bent een sollicitant die bij de teams pagina van Triple terecht is gekomen op
 
 Ik heb samen met een gebruiker mijn (hamburger) menu getest. De gebruiker heeft eerst mijn taken en scenarios gelezen en toen de testen uitgevoerd. Hier kwam het volgende uit:
 
+Duidelijk
+Ziet waar je bent
+Misschien 'menu' naast het hamburger menu
+Linkjes werken nog niet
+En menu scrollt mee
+
