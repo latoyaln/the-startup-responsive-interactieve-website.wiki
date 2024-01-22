@@ -19,3 +19,12 @@ Ik heb samen met een gebruiker mijn (hamburger) menu getest. De gebruiker heeft 
 
 Mijn gebruiker vond het een duidelijk design en ze ziet waar ze is bij de zero state. Ze gaf aan dat het misschien handig is om het woord 'menu' naast het hamburger menu te plaatsen voor toegankelijk. Ik ga kijken of ik dit misschien kan oplossen met een aria-label. De linkjes van de navigatie werken nog niet en zodra je naar beneden scrollt op de pagina dan scrollt het menu mee.
 
+## Issues 19-01
+
+Ik heb verschillende issues gekregen tijdens de code en design review.
+Zo kreeg ik als feedback dat ik bij 1 van mijn afbeeldingen de alt mis. Ik heb dit verder overal omdat dit handig is als de afbeelding bijvoorbeeld niet laad en/of iemand met een screenreader de website bekijkt.
+
+Ook had ik als issue gekregen dat ik een a in een button heb gezet. Ik had dit waarschijnlijk perongeluk gedaan en over het hoofd gezien want dit moest gewoon een a element zijn. Ik heb de issue opgelost door de button element te verwijderen.
+
+Verder kwam in het college ook nogmaals aanbod dat de sections een header moeten hebben. Ik heb dit dus toegevoegd aan mijn sections. Ook heb ik sommige sections gewoon verwijderd.
+
