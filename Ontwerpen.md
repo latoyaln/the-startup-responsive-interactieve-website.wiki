@@ -16,3 +16,9 @@
 ![Schermafbeelding 2024-01-15 om 11 24 30 AM](https://github.com/latoyaln/the-startup-responsive-interactieve-website/assets/76912011/25ab342c-dbab-4558-96d4-5fad3395b644)
 
 
+## Wiki Schets
+
+![Wiki.pdf](https://github.com/latoyaln/the-startup-responsive-interactieve-website/files/14036303/Wiki.pdf)
+
+
+
