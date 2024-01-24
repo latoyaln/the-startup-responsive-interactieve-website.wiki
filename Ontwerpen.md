@@ -18,7 +18,12 @@
 
 ## Wiki Schets
 
+Wij hebben een schets gemaakt om de wiki te verbeteren. Bij deze versie maken wij geen gebruik van emojis.
 ![Wiki.pdf](https://github.com/latoyaln/the-startup-responsive-interactieve-website/files/14036303/Wiki.pdf)
+
+ Bij deze versie maken wij wel gebruik van emojis.
+![Wiki schets 2.pdf](https://github.com/latoyaln/the-startup-responsive-interactieve-website/files/14036451/Wiki.schets.2.pdf)
+
 
 
 
