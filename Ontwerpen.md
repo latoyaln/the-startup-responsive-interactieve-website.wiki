@@ -22,7 +22,7 @@ Wij hebben een schets gemaakt om de wiki te verbeteren. Bij deze versie maken wi
 
 ![Wiki.pdf](https://github.com/latoyaln/the-startup-responsive-interactieve-website/files/14036303/Wiki.pdf)
 
-Bij deze versie maken wij wel gebruik van emojis.
+Bij deze versie maken wij wel gebruik van emojis. Dit willen wij toepassen op ons eigen wiki
 
 ![Wiki-Schets-2.pdf](https://github.com/latoyaln/the-startup-responsive-interactieve-website/files/14036505/Wiki-Schets-2.pdf)
 
