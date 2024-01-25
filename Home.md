@@ -2,11 +2,11 @@ Welcome to the the startup responsive interactieve website wiki!
 
 ## Navigeer: 
 
-*  [Analyseren 🧐](https://github.com/latoyaln/the-startup-responsive-interactieve-website/wiki/Analyseren)
-*  [Bouwen 🔧](https://github.com/latoyaln/the-startup-responsive-interactieve-website/wiki/Bouwen)
-*  [Integreren 📤](https://github.com/latoyaln/the-startup-responsive-interactieve-website/wiki/Integreren)
-*  [Ontwerpen ✏️](https://github.com/latoyaln/the-startup-responsive-interactieve-website/wiki/Ontwerpen)
-*  [Testen 🔬](https://github.com/latoyaln/the-startup-responsive-interactieve-website/wiki/Testen)
+*  [Analyseren 🧐](https://github.com/latoyaln/the-startup-responsive-interactieve-website/wiki/1.-Analyseren-🧐#debriefing)
+*  [Ontwerpen ✏️](https://github.com/latoyaln/the-startup-responsive-interactieve-website/wiki/2.-Ontwerpen-✏%EF%B8%8F#schetsen)
+*  [Bouwen 🔧](https://github.com/latoyaln/the-startup-responsive-interactieve-website/wiki/3.-Bouwen-🔧#tasks)
+*  [Integreren 📤](https://github.com/latoyaln/the-startup-responsive-interactieve-website/wiki/4.-Integreren-📤)
+*  [Testen 🔬](https://github.com/latoyaln/the-startup-responsive-interactieve-website/wiki/5.-Testen-🔬#test-plan)
 
 
 ### De opdracht:
@@ -17,6 +17,7 @@ Maak een concept waarop Triple op zijn jobs website, teams op een unieke manier 
 Deze repositroy is opgelost als ik:
 
  - Minstens 1 pagina van de Development teams heb
+ - Een responsive design heb
  - De Triple huisstijl gebruik
  - De cultuur van Triple terug te zien is
  - Sollicitanten kan overtuigen om te solliciteren
