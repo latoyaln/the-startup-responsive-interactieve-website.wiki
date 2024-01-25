@@ -1,6 +1,8 @@
 Welcome to the the startup responsive interactieve website wiki!
 
-## Navigeer: 
+## Navigatie
+
+In deze repository doorloop ik de development lifecycle.
 
 *  [Analyseren 🧐](https://github.com/latoyaln/the-startup-responsive-interactieve-website/wiki/1.-Analyseren-🧐#debriefing)
 *  [Ontwerpen ✏️](https://github.com/latoyaln/the-startup-responsive-interactieve-website/wiki/2.-Ontwerpen-✏%EF%B8%8F#schetsen)
