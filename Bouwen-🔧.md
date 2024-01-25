@@ -16,40 +16,20 @@ De navbar heb ik gemaakt door gebruik te maken van een nav element
 
 ``<nav> </nav>``
 
-Hier heb ik vervolgens een Unordered List ingezet met List items die linken naar externe sites of andere sections.
+Hier heb ik vervolgens een Unordered List ingezet met List items die linken naar andere paginas binnen de Triple site.
 
 Hier heb ik ook de Triple logo aan toegevoegd
 
-Omdat ik mij heb gefocust op mobile first heb ik een hamburger menu gemaakt.
+Omdat ik mij heb gefocused op mobile first heb ik een hamburger menu gemaakt.
+
+Voor het hamburger menu maak ik gebruik van aria labels zodat de screenreader weet wat de iconen doen. 
 
 ```
-@media (max-width: 1000px) {
-    .menu {
-        position: fixed;
-        left: -100%;
-        top: 5rem;
-        flex-direction: column;
-        background-color: #fff;
-        width: 100%;
-        border-radius: 10px;
-        text-align: center;
-        transition: 0.3s;
-        box-shadow:
-            0 10px 27px rgba(0, 0, 0, 0.05);
-    }
-    .menu.active {
-        left: 0;
-    }
-
-    .menu-item {
-        margin: 2.5rem 0;
-    }
-
-    .hambrgr {
-        display: block;
-        cursor: pointer;
-    }
-}
+<button class="hambrgr" aria-label="Toggle Menu"> 
+      <span class="bar"></span>
+      <span class="bar"></span>
+      <span class="bar"></span>
+</button>
 ```
 
 Het hamburger menu werkt doordat ik gebruik maak van JavaScript
